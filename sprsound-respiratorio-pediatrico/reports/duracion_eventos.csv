@@ -1,0 +1,8 @@
+event_label,count,median,mean
+Coarse Crackle,66,0.865,0.904
+Fine Crackle,1167,0.909,0.953
+Normal,6887,1.365,1.455
+Rhonchi,53,0.778,0.792
+Stridor,17,0.933,1.039
+Wheeze,865,0.569,0.636
+Wheeze+Crackle,34,1.061,1.112

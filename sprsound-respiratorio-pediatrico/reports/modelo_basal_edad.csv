@@ -1,0 +1,7 @@
+evaluacion,edad,pacientes,eventos,prevalencia_pct,pr_auc,roc_auc
+prueba propia,<2 años,6,225,27.56,0.8595,0.9459
+prueba propia,2-5 años,22,545,3.67,0.6741,0.9494
+prueba propia,>=6 años,14,216,0.93,0.2763,0.9136
+inter oficial,<2 años,12,712,41.01,0.8913,0.9008
+inter oficial,2-5 años,23,578,1.38,0.2883,0.9404
+inter oficial,>=6 años,6,139,4.32,0.9762,0.9987

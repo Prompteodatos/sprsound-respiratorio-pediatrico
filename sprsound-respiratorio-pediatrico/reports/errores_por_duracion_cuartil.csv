@@ -1,0 +1,5 @@
+duracion_cuartil,pacientes,eventos,positivos,prevalencia_pct,fn,fn_pct_positivos,fp,fp_pct_negativos,pr_auc
+Q1 corta,215,2279,706,30.98,116,16.43,392,24.92,0.8359
+Q2,247,2267,136,6.0,22,16.18,215,10.09,0.6252
+Q3,260,2272,45,1.98,4,8.89,128,5.75,0.5683
+Q4 larga,255,2271,12,0.53,2,16.67,106,4.69,0.4144

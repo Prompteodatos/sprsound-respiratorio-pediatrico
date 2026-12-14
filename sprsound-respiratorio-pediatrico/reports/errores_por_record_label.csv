@@ -1,0 +1,5 @@
+record_label,pacientes,eventos,positivos,prevalencia_pct,fn,fn_pct_positivos,fp,fp_pct_negativos,pr_auc
+CAS,66,1169,587,50.21,96,16.35,135,23.2,0.8845
+CAS & DAS,38,714,312,43.7,48,15.38,102,25.37,0.8636
+DAS,97,1156,0,0.0,0,,184,15.92,
+Normal,268,6050,0,0.0,0,,420,6.94,

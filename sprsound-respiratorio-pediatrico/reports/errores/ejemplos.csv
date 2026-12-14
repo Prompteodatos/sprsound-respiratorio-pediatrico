@@ -1,0 +1,13 @@
+archivo,tipo,probabilidad,etiqueta,edad,sexo,localizacion,enfermedad,duracion_s
+fp_01.wav,FP,1.0,Stridor,0.2,M,p3,Pneumonia (non-severe),0.434
+fp_02.wav,FP,1.0,Normal,0.7,M,p1,Pneumonia (severe),0.68
+fp_03.wav,FP,1.0,Rhonchi,0.5,F,p4,Pneumonia (non-severe),1.261
+fp_04.wav,FP,1.0,Rhonchi,0.5,F,p4,Pneumonia (non-severe),1.149
+fp_05.wav,FP,1.0,Stridor,0.2,M,p3,Pneumonia (non-severe),1.116
+fp_06.wav,FP,0.9999,Stridor,0.2,M,p3,Pneumonia (non-severe),1.096
+fn_07.wav,FN,0.0009,Wheeze,7.0,M,p3,Pneumonia (non-severe),0.31
+fn_08.wav,FN,0.0014,Wheeze,7.0,M,p3,Pneumonia (non-severe),0.257
+fn_09.wav,FN,0.0025,Wheeze,1.7,M,p1,Pneumonia (non-severe),0.306
+fn_10.wav,FN,0.0025,Wheeze,4.3,M,p3,Asthma,0.908
+fn_11.wav,FN,0.0026,Wheeze,1.5,M,p1,Pneumonia (non-severe),0.518
+fn_12.wav,FN,0.0031,Wheeze,2.0,M,p2,Pneumonia (non-severe),0.931

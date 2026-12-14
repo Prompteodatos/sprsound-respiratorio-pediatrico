@@ -1,0 +1,20 @@
+split_official,event_label,eventos,porcentaje_en_particion
+inter_test_json,Coarse Crackle,3,0.21
+inter_test_json,Fine Crackle,80,5.6
+inter_test_json,Normal,1040,72.78
+inter_test_json,Wheeze,305,21.34
+inter_test_json,Wheeze+Crackle,1,0.07
+intra_test_json,Coarse Crackle,14,1.39
+intra_test_json,Fine Crackle,175,17.43
+intra_test_json,Normal,688,68.53
+intra_test_json,Rhonchi,14,1.39
+intra_test_json,Stridor,2,0.2
+intra_test_json,Wheeze,108,10.76
+intra_test_json,Wheeze+Crackle,3,0.3
+train2022,Coarse Crackle,49,0.74
+train2022,Fine Crackle,912,13.7
+train2022,Normal,5159,77.51
+train2022,Rhonchi,39,0.59
+train2022,Stridor,15,0.23
+train2022,Wheeze,452,6.79
+train2022,Wheeze+Crackle,30,0.45

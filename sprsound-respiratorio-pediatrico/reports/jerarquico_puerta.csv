@@ -1,0 +1,6 @@
+subtipo,positivos,pct_positivos_pasa_puerta,pr_auc_condicional_en_adventicios,prevalencia_en_adventicios_pct,lambdas_etapa2
+tonal,969,79.8,0.9314,44.0,"1.0,0.01,1.0,0.1,0.01"
+sibilancias,899,81.6,0.872,40.8,"10.0,0.1,1.0,1.0,10.0"
+crepitantes_finos,1201,56.9,0.8683,54.5,"10.0,0.01,0.01,0.01,0.01"
+cualquier_crepitante,1267,56.9,0.9058,57.5,"10.0,0.01,0.01,0.01,0.01"
+roncus,53,50.9,0.6116,2.4,"10.0,10.0,1.0,10.0,10.0"

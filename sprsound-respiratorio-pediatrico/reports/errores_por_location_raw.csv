@@ -1,0 +1,5 @@
+location_raw,pacientes,eventos,positivos,prevalencia_pct,fn,fn_pct_positivos,fp,fp_pct_negativos,pr_auc
+p1,262,2245,217,9.67,35,16.13,213,10.5,0.7807
+p2,269,2390,245,10.25,47,19.18,253,11.79,0.7416
+p3,259,2104,235,11.17,34,14.47,200,10.7,0.7805
+p4,267,2350,202,8.6,28,13.86,175,8.15,0.7666

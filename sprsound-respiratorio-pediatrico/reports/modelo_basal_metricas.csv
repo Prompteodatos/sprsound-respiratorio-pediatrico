@@ -1,0 +1,7 @@
+evaluacion,pacientes,eventos,prevalencia_pct,pr_auc,roc_auc,brier,calib_intercepto,calib_pendiente,sens_espec90,sens_espec80,umbral_validacion,sensibilidad,especificidad,vpp,vpn,lambda,pr_auc_validacion,pr_auc_ic95
+audio | validación propia,45,1522,10.32,0.7515,0.917,0.0473,0.324,0.963,0.7962,0.879,0.0837,0.7962,0.9004,0.4789,0.9746,0.01,0.7515,
+audio | prueba propia,42,986,8.52,0.8035,0.9656,0.0351,-1.66,0.532,0.9286,0.9524,0.0837,0.9286,0.8792,0.4171,0.9925,0.01,0.7515,0.629-0.885
+audio+edad/sexo/localización | validación propia,45,1522,10.32,0.7653,0.9304,0.0465,0.435,0.981,0.8471,0.9045,0.0783,0.8471,0.9011,0.4963,0.9809,0.01,0.7653,
+audio+edad/sexo/localización | prueba propia,42,986,8.52,0.8055,0.9668,0.0341,-1.683,0.525,0.9286,0.9524,0.0783,0.9405,0.867,0.397,0.9936,0.01,0.7653,0.618-0.914
+audio+edad/sexo/localización | inter oficial,41,1429,21.41,0.8446,0.9301,0.0748,0.113,0.723,0.8333,0.8954,0.0783,0.8693,0.854,0.6186,0.96,0.01,,0.638-0.933
+audio+edad/sexo/localización | intra oficial,160,1004,11.06,0.6819,0.8783,0.0573,0.163,0.777,0.7477,0.8018,0.0783,0.7387,0.9015,0.4824,0.9652,0.01,,0.558-0.779

@@ -1,0 +1,3 @@
+sexo,pacientes,eventos,positivos,prevalencia_pct,fn,fn_pct_positivos,fp,fp_pct_negativos,pr_auc
+F,138,3982,279,7.01,48,17.2,253,6.83,0.7418
+M,150,5107,620,12.14,96,15.48,588,13.1,0.7765

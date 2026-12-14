@@ -1,0 +1,4 @@
+age_group,pacientes,eventos,positivos,prevalencia_pct,fn,fn_pct_positivos,fp,fp_pct_negativos,pr_auc
+<2 años,45,2169,568,26.19,67,11.8,394,24.61,0.816
+2-5 años,147,4216,221,5.24,40,18.1,375,9.39,0.722
+>=6 años,96,2704,110,4.07,37,33.64,72,2.78,0.6493

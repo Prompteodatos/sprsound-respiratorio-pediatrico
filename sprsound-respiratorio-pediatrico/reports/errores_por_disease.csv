@@ -1,0 +1,7 @@
+disease,pacientes,eventos,positivos,prevalencia_pct,fn,fn_pct_positivos,fp,fp_pct_negativos,pr_auc
+Asthma,33,821,102,12.42,25,24.51,24,3.34,0.8338
+Bronchitis,19,451,5,1.11,1,20.0,42,9.42,0.7307
+Control Group,19,431,0,0.0,0,,19,4.41,
+Other respiratory diseases,23,830,134,16.14,13,9.7,60,8.62,0.9046
+Pneumonia (non-severe),175,5756,512,8.9,87,16.99,570,10.87,0.7268
+Pneumonia (severe),19,800,146,18.25,18,12.33,126,19.27,0.7783

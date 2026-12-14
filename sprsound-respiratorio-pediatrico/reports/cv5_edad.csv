@@ -1,0 +1,4 @@
+edad,pacientes,eventos,positivos,prevalencia_pct,pr_auc,roc_auc,brier
+<2 años,45,2169,568,26.19,0.8101,0.906,0.0935
+2-5 años,147,4216,221,5.24,0.7258,0.936,0.0248
+>=6 años,96,2704,110,4.07,0.6522,0.9125,0.023

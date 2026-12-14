@@ -1,0 +1,11 @@
+subtipo,modelo,prevalencia_pct,pr_auc,pr_auc_ic95,roc_auc,sens_espec90,brier
+tonal,directo,10.66,0.8189,0.744-0.881,0.9425,0.8566,0.0381
+tonal,jerárquico,10.66,0.7888,0.708-0.856,0.9365,0.8266,0.0424
+sibilancias,directo,9.89,0.7662,0.687-0.832,0.9317,0.8331,0.0402
+sibilancias,jerárquico,9.89,0.7579,0.674-0.823,0.9329,0.8154,0.0416
+crepitantes_finos,directo,13.21,0.4861,0.361-0.597,0.8413,0.5853,0.0874
+crepitantes_finos,jerárquico,13.21,0.4757,0.354-0.568,0.8218,0.5554,0.089
+cualquier_crepitante,directo,13.94,0.5042,0.371-0.616,0.8413,0.5825,0.09
+cualquier_crepitante,jerárquico,13.94,0.4845,0.379-0.582,0.8199,0.547,0.093
+roncus,directo,0.58,0.3272,0.093-0.539,0.9251,0.8302,0.0048
+roncus,jerárquico,0.58,0.3255,0.100-0.559,0.946,0.8113,0.0047

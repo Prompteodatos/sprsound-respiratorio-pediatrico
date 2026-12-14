@@ -1,0 +1,4 @@
+split_official,pacientes,grabaciones,filas,eventos_anotados
+inter_test_json,41,355,1437,1429
+intra_test_json,162,379,1006,1004
+train2022,251,1949,6833,6656

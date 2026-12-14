@@ -1,0 +1,7 @@
+disease,pacientes,eventos,sibilancias_pct,crepitantes_finos_pct
+Pneumonia (non-severe),175,5756,8.9,17.62
+Asthma,33,821,12.42,2.19
+Other respiratory diseases,23,830,16.14,5.18
+Bronchitis,19,451,1.11,1.33
+Control Group,19,431,0.0,0.0
+Pneumonia (severe),19,800,18.25,15.0
